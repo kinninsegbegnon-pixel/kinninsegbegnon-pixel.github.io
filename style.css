@@ -1,0 +1,54 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 13px;
+    margin: 0px;
+    padding: 0px;
+    background-image: url(fond.jpg);
+    background-repeat: no-repeat;
+    background-position: top center center;
+    background-position: top ;
+    font-weight: 100%;
+    background-attachment: fixed;
+    height: 200px;
+    background-size: cover;
+
+}
+.filgrane{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    font-size: 100px;
+    color: #000;
+    opacity: 0.1;
+    pointer-events: none;
+    z-index: 999;
+
+}
+.di{
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+    text-decoration: dashed;
+    border: solid 3px yellow;
+    padding: 10px;
+    margin: 5px;
+    margin-top: double;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+nav{
+    text-align: center;
+    text-decoration: solid;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: yellowgreen;
+}
+
+footer{
+    height: 100px;
+    margin-top: 800px;
+    text-align: center;
+    text-transform: uppercase;
+}
